@@ -1,0 +1,26 @@
+Package: surviclprior
+Type: Package
+Title: Synthetic Survival-Data Prior of SurvICL
+Version: 0.1.0
+Authors@R: person("Your", "Name", email = "you@example.com", role = c("aut", "cre"))
+Description: An independent implementation, not affiliated with the original
+    authors, of the synthetic survival-data prior described in
+    Alberge et al. (2026) "SurvICL: A Foundation Model for In-Context Survival
+    Analysis" <arXiv:2610.22242>. Features come from a random structural causal
+    model; event times from a random baseline hazard combined with a
+    proportional-odds model; observations are censored by
+    a concurrent censoring process and an end-of-study cutoff. Includes exact
+    survival curves and plots.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    R6,
+    stats,
+    graphics,
+    grDevices,
+    utils
+Suggests:
+    ranger,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.1
