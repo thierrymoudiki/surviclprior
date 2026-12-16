@@ -8,7 +8,7 @@ SurvICL authors.
 ## Quickstart
 
 ```r
-install.packages("surviclprior_0.1.0.tar.gz", repos = NULL, type = "source")
+remotes::install_github("thierrymoudiki/surviclprior")
 library(surviclprior)
 
 # 1. Define the prior: each dataset gets 500-2000 rows and 5-50 features
